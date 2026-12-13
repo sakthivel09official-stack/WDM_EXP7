@@ -1,7 +1,7 @@
 ### EX7 Implementation of Link Analysis using HITS Algorithm
-###NAME:SAKTHIVEL B
+NAME:SAKTHIVEL B
 
-###REG NO:212225230240
+REG NO:212225230240
 ### AIM: To implement Link Analysis using HITS Algorithm in Python.
 ### Description:
 <div align = "justify">
